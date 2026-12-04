@@ -10,8 +10,7 @@
 
 
 
-
-🛜 Currently working on my own [Webpage]((https://harshkr21343.netlify.app/))<br>
+🛜 Currently working on my own [Webpage](https://harshk9650.vercel.app/)<br>
 👨🏼‍🎓Studying at Lovely Professional University CSE<br>
 👨🏼‍💻 Software Engineer | Automation Tester | DevOps Engineer  <br>
 ⚙️ CI/CD | Docker | Git | Linux | Automation  <br>
